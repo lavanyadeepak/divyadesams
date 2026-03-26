@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Divya Desams · 108 Sacred Abodes · GHTN</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/styles/styles.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <a href="index.html" class="nav-back">← GHTN</a>
+    <div class="nav-divider"></div>
+    <span class="nav-title">Divya Desams</span>
+  </div>
+  <div class="nav-right">
+    <a href="#temples" class="nav-link">Temples</a>
+    <a href="#regions" class="nav-link">Regions</a>
+    <a href="#alvars" class="nav-link">Alvars</a>
+    <a href="#pilgrimage" class="nav-link">My Pilgrimage</a>
+    <a href="#pilgrimage" class="nav-cta">Start journey</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">Nalayira Divya Prabandham</div>
+  <h1 class="hero-title">108 <em>Divya Desams</em></h1>
+  <p class="hero-subtitle">The Sacred Abodes of Lord Vishnu</p>
+  <p class="hero-desc">Sung by the twelve Alvars in 4000 verses of divine Tamil poetry, these temples are among the most revered Vaishnava shrines in the world.</p>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">108</div>
+      <div class="stat-lbl">Sacred Shrines</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">12</div>
+      <div class="stat-lbl">Alvar Poets</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">4000</div>
+      <div class="stat-lbl">Divine Verses</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">5</div>
+      <div class="stat-lbl">Regions</div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTERS -->
+<div class="filters-bar">
+  <span class="filter-lbl">Region ·</span>
+  <div class="chip active" onclick="filterTemples('all', this)">All 108</div>
+  <div class="chip" onclick="filterTemples('tondai', this)">Tondai Nadu</div>
+  <div class="chip" onclick="filterTemples('chola', this)">Chola Nadu</div>
+  <div class="chip" onclick="filterTemples('pandya', this)">Pandya Nadu</div>
+  <div class="chip" onclick="filterTemples('malai', this)">Malai Nadu</div>
+  <div class="chip" onclick="filterTemples('north', this)">North India</div>
+  <div class="chip" onclick="filterTemples('vaikuntam', this)">Divya Desam in Heaven</div>
+</div>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- FEATURED -->
+  <div class="featured" id="featured">
+    <div class="featured-visual">
+      <span class="featured-badge">Featured Desam</span>
+      <div class="featured-glyph">ஸ்ரீ</div>
+      <div class="featured-mantram">Om Namo Narayanaya</div>
+    </div>
+    <div class="featured-info">
+      <div class="desam-id">Divya Desam · 01 of 108</div>
+      <h2 class="featured-name">Srirangam</h2>
+      <div class="featured-loc">
+        <svg width="12" height="14" viewBox="0 0 12 14" fill="none"><path d="M6 0C3.24 0 1 2.24 1 5c0 3.75 5 9 5 9s5-5.25 5-9c0-2.76-2.24-5-5-5zm0 6.5a1.5 1.5 0 110-3 1.5 1.5 0 010 3z" fill="currentColor"/></svg>
+        Tiruchirappalli, Tamil Nadu
+      </div>
+      <p class="featured-desc">The foremost of all Divya Desams, Sri Ranganathaswamy temple is the largest functioning Hindu temple in the world, spread across 156 acres on the island of Srirangam in the Cauvery river. Known as Bhooloka Vaikuntam — Vishnu's heaven on earth.</p>
+      <div class="deity-box">
+        <div class="deity-item">
+          <div class="deity-lbl">Presiding Deity</div>
+          <div class="deity-name">Sri Ranganatha</div>
+        </div>
+        <div class="deity-item">
+          <div class="deity-lbl">Thayar (Goddess)</div>
+          <div class="deity-name">Sri Ranganayaki</div>
+        </div>
+        <div class="deity-item">
+          <div class="deity-lbl">Sung by</div>
+          <div class="deity-name">All 12 Alvars</div>
+        </div>
+        <div class="deity-item">
+          <div class="deity-lbl">Region</div>
+          <div class="deity-name">Chola Nadu</div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn-primary" onclick="openModal(0)">Explore temple →</button>
+        <button class="btn-secondary">Add to pilgrimage</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- REGIONS -->
+  <div id="regions">
+    <div class="sec-header">
+      <span class="sec-title">Browse by Region</span>
+      <span class="sec-count">5 traditional regions</span>
+    </div>
+    <div class="regions-grid">
+      <div class="region-card" onclick="filterTemples('tondai', null)">
+        <div class="region-num">17</div>
+        <div class="region-name">Tondai Nadu</div>
+        <div class="region-count">temples · Tamil Nadu (north)</div>
+      </div>
+      <div class="region-card" onclick="filterTemples('chola', null)">
+        <div class="region-num">40</div>
+        <div class="region-name">Chola Nadu</div>
+        <div class="region-count">temples · Tamil Nadu (central)</div>
+      </div>
+      <div class="region-card" onclick="filterTemples('pandya', null)">
+        <div class="region-num">19</div>
+        <div class="region-name">Pandya Nadu</div>
+        <div class="region-count">temples · Tamil Nadu (south)</div>
+      </div>
+      <div class="region-card" onclick="filterTemples('malai', null)">
+        <div class="region-num">13</div>
+        <div class="region-name">Malai Nadu</div>
+        <div class="region-count">temples · Kerala</div>
+      </div>
+      <div class="region-card" onclick="filterTemples('north', null)">
+        <div class="region-num">12</div>
+        <div class="region-name">North India</div>
+        <div class="region-count">temples · UP, Uttarakhand etc.</div>
+      </div>
+      <div class="region-card" onclick="filterTemples('vaikuntam', null)">
+        <div class="region-num">3</div>
+        <div class="region-name">Divya Desam in Heaven</div>
+        <div class="region-count">Sri Vaikuntam, Thiruparkadal, Thiruvayodhya</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEMPLES GRID -->
+  <div id="temples">
+    <div class="sec-header">
+      <span class="sec-title">All Divya Desams</span>
+      <span class="sec-count" id="temple-count">108 temples</span>
+    </div>
+    <div class="temple-grid" id="temple-grid"></div>
+  </div>
+
+  <!-- ALVAR VERSE -->
+  <div class="verse-block" id="alvars">
+    <div class="verse-left">
+      <div class="verse-tag">Verse of the day</div>
+      <div class="verse-alvar-name">Nammalvar</div>
+      <div class="verse-source">Thiruvaymozhi · 1.1.1<br>circa 8th century CE</div>
+    </div>
+    <div class="verse-content">
+      <div class="verse-tamil">
+        உயர்வற உயர்நலம் உடையவன் எவன் அவன்<br>
+        மயர்வற மதிநலம் அருளினன் எவன் அவன்<br>
+        அயர்வறும் அமரர்கள் அதிபதி எவன் அவன்<br>
+        துயரறு சுடரடி தொழுதெழென் மனனே
+      </div>
+      <div class="verse-translation">
+        "He who possesses unsurpassed and perfect excellence — who is he?<br>
+        He who granted unerring, pure knowledge — who is he?<br>
+        He who is the lord of the ever-wakeful gods — who is he?<br>
+        O my mind, rise and worship the radiant feet that dispel all sorrow."
+      </div>
+    </div>
+  </div>
+
+  <!-- PILGRIMAGE TRACKER -->
+  <div id="pilgrimage">
+    <div class="sec-header">
+      <span class="sec-title">Your Pilgrimage</span>
+      <span class="sec-link">Manage visited temples →</span>
+    </div>
+    <div class="tracker-card">
+      <div class="tracker-info">
+        <div class="tracker-title">Temples visited</div>
+        <div class="tracker-sub">Track your journey across the 108 Divya Desams</div>
+        <div class="tracker-bar-bg">
+          <div class="tracker-bar-fill" id="tracker-fill"></div>
+        </div>
+        <div class="tracker-numbers">
+          <strong id="visited-count">0</strong> of 108 Divya Desams visited
+        </div>
+      </div>
+      <div class="tracker-action">
+        <div class="tracker-pct" id="tracker-pct">0%</div>
+        <div class="tracker-pct-lbl">completed</div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-title">Global Hindu Temple Network</div>
+  <div class="footer-text">Part of Lavanya Deepak's personal website · GHTN project<br>A digital tribute to the sacred heritage of Sanatana Dharma</div>
+  <div class="footer-links">
+    <a href="index.html" class="footer-link">Home</a>
+    <a href="#" class="footer-link">Siva Temples</a>
+    <a href="#" class="footer-link">Ayyappa</a>
+    <a href="#" class="footer-link">Prayer Time</a>
+    <a href="#" class="footer-link">Contact</a>
+  </div>
+  <div style="margin-top:1.5rem;font-size:11px;color:rgba(255,255,255,0.15);font-weight:300;">
+    © 2026 Lavanya Deepak. All rights reserved.
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModalOnOverlay(event)">
+  <div class="modal" id="modal-content">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-num" id="modal-num"></div>
+    <div class="modal-name" id="modal-name"></div>
+    <div class="modal-loc" id="modal-loc"></div>
+    <p class="modal-body" id="modal-body"></p>
+    <div class="modal-tag">Presiding deity</div>
+    <div class="modal-deity" id="modal-deity"></div>
+    <div class="modal-tag">Sung by</div>
+    <div class="modal-alvar" id="modal-alvar"></div>
+  </div>
+</div>
+
+<script>
+const temples = [
+  { num:1, name:"Srirangam", loc:"Tiruchirappalli, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Sri Ranganatha · Ranganayaki", alvar:"All 12 Alvars", desc:"The foremost Divya Desam and the largest functioning Hindu temple in the world, spread across 156 acres on the island of Srirangam." },
+  { num:2, name:"Thirukkudanthai", loc:"Kumbakonam, TN", region:"chola", glyph:"ஓம்", deity:"Saranga Pani · Komalavalli", alvar:"Thirumangai Alvar", desc:"Home to Lord Saranga Pani, a reclining form of Vishnu on the banks of the river Kaveri. The temple tank Potramarai Kulam is famous." },
+  { num:3, name:"Thirukannamangai", loc:"Sirkazhi, TN", region:"chola", glyph:"விஷ்", deity:"Bhaktavatsala · Abhaya Nayaki", alvar:"Thirumangai Alvar", desc:"A temple where the Lord is praised for his compassion towards devotees, located in the fertile Chola heartland." },
+  { num:4, name:"Sirkazhi", loc:"Sirkazhi, TN", region:"chola", glyph:"நம:", deity:"Trivikrama · Komalavalli", alvar:"Tondaradipodi Alvar", desc:"One of the oldest temples in the Chola region, associated with the legend of Vamana and Trivikrama." },
+  { num:5, name:"Thiruvellarai", loc:"Trichy, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Pundarikakshan · Komalavalli", alvar:"Thirumangai Alvar", desc:"Situated on a hillock 20 km from Srirangam, this ancient temple is said to be one of the oldest Divya Desams." },
+  { num:6, name:"Thiruindalur", loc:"near Sirkazhi, TN", region:"chola", glyph:"ஓம்", deity:"Parimala Ranganatha · Indiravalli", alvar:"Thirumangai Alvar", desc:"A Divya Desam where the presiding deity is in a standing posture, known for its fragrant flowers." },
+  { num:7, name:"Thiruindhalur", loc:"near Papanasam, TN", region:"chola", glyph:"விஷ்", deity:"Parimala Ranganatha", alvar:"Thirumangai Alvar", desc:"Known for the divine fragrance that surrounds the presiding deity, this temple is beloved by pilgrims." },
+  { num:8, name:"Thirucherai", loc:"near Kumbakonam, TN", region:"chola", glyph:"நம:", deity:"Saranathan · Komalavalli", alvar:"Thirumangai Alvar", desc:"An ancient Chola-era temple on the banks of the Cauvery known for its exquisite sculpture and architecture." },
+  { num:9, name:"Thirukkannangudi", loc:"near Sirkazhi, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Trivikrama · Abhaya Valli", alvar:"Thirumangai Alvar", desc:"Associated with the cosmic stride of Trivikrama who measured the worlds in three steps." },
+  { num:10, name:"Thiruvellakkulam", loc:"near Madurai, TN", region:"pandya", glyph:"ஓம்", deity:"Kallapiran · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Pandya Nadu Desam known for its serene tank and ancient stone carvings depicting Vishnu's exploits." },
+  { num:11, name:"Srivilliputtur", loc:"Srivilliputtur, TN", region:"pandya", glyph:"ஸ்ரீ", deity:"Vatapatrasayee · Andal", alvar:"Periyalvar & Andal", desc:"Birthplace of the poetess saint Andal, who wore garlands meant for the deity. The temple gopuram features on the Tamil Nadu government logo." },
+  { num:12, name:"Thirumogur", loc:"near Madurai, TN", region:"pandya", glyph:"விஷ்", deity:"Kallamegha Perumal · Kamalavalli", alvar:"Thirumangai Alvar", desc:"Located close to Madurai, this Desam is known for its dark-hued deity reminiscent of rain clouds." },
+  { num:13, name:"Alagar Kovil", loc:"near Madurai, TN", region:"pandya", glyph:"நம:", deity:"Kallazhagar · Sundaravalli", alvar:"Multiple Alvars", desc:"Situated on the beautiful Alagar Hills, this temple is especially vibrant during the Chittirai festival in Madurai." },
+  { num:14, name:"Thirunandipura Vinnagaram", loc:"near Kumbakonam, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Jagannatha Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"One of the five Vinnagaram temples in Tamil Nadu dedicated to Vishnu in his Paramapada (heavenly abode) form." },
+  { num:15, name:"Thirupaadagam", loc:"near Kanchipuram, TN", region:"tondai", glyph:"ஓம்", deity:"Pandava Dhooda Perumal · Rushikulavalli", alvar:"Thirumangai Alvar", desc:"A Tondai Nadu Desam associated with the Mahabharata, where Lord Vishnu appeared as a messenger to the Pandavas." },
+  { num:16, name:"Kanchi Varadaraja", loc:"Kanchipuram, TN", region:"tondai", glyph:"விஷ்", deity:"Varadaraja Perumal · Perundevi", alvar:"Thirumangai Alvar", desc:"One of the most important Vaishnava temples in India, located in the ancient city of Kanchipuram." },
+  { num:17, name:"Thiruoorraga", loc:"Kanchipuram, TN", region:"tondai", glyph:"நம:", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"Home to the magnificent Trivikrama, who covered the three worlds with his cosmic stride." },
+  { num:18, name:"Thiruvelukkai", loc:"Kanchipuram, TN", region:"tondai", glyph:"ஸ்ரீ", deity:"Azhagiya Singa Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"The presiding deity here is Narasimha — the man-lion incarnation of Vishnu who protected his devotee Prahlada." },
+  { num:19, name:"Thiru Neeragam", loc:"Kanchipuram, TN", region:"tondai", glyph:"ஓம்", deity:"Jagadeeswara Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"An ancient temple in Kanchipuram associated with the lord of the universe." },
+  { num:20, name:"Thiru Karambur", loc:"Kanchipuram, TN", region:"tondai", glyph:"விஷ்", deity:"Ulagalantha Perumal · Amrithavalli", alvar:"Thirumangai Alvar", desc:"A Divya Desam in the sacred Kanchipuram cluster celebrating Vamana's universal stride." },
+  { num:21, name:"Thiruputkuzhi", loc:"near Kanchipuram, TN", region:"tondai", glyph:"நம:", deity:"Vijayasana Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"Known for the legend of Jayanta (Indra's son) being punished here for disturbing Sita." },
+  { num:22, name:"Thiruninravur", loc:"near Chennai, TN", region:"tondai", glyph:"ஸ்ரீ", deity:"Bakthavatsala Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"A temple close to Chennai where the deity shows special compassion to his devotees." },
+  { num:23, name:"Thiruevvul", loc:"near Chennai, TN", region:"tondai", glyph:"ஓம்", deity:"Trivikrama · Nila Nayaki", alvar:"Thirumangai Alvar", desc:"One of the Tondai Nadu Desams near modern Chennai, associated with the cosmic Trivikrama form." },
+  { num:24, name:"Thiruvidanthai", loc:"near Chennai, TN", region:"tondai", glyph:"விஷ்", deity:"Nithyakalyana Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"The deity here is always depicted in an auspicious (Kalyana) form, welcoming the devout." },
+  { num:25, name:"Thiruneermalai", loc:"near Chennai, TN", region:"tondai", glyph:"நம:", deity:"Trivikrama · Neelaveni", alvar:"Thirumangai Alvar", desc:"A twin-temple with both cave and structural shrines on a rocky hill south of Chennai." },
+  { num:26, name:"Thirukkadalmallai", loc:"Mahabalipuram, TN", region:"tondai", glyph:"ஸ்ரீ", deity:"Sthala Sayana Perumal · Nila Devi", alvar:"Thirumangai Alvar", desc:"Located in the ancient port city of Mahabalipuram, this Desam features Vishnu reclining on the shore." },
+  { num:27, name:"Thirumayam", loc:"Pudukottai, TN", region:"pandya", glyph:"ஓம்", deity:"Kudamudu Kodan · Komalavalli", alvar:"Thirumangai Alvar", desc:"A rock-cut temple with impressive sculptures on a large hill in Pudukottai district." },
+  { num:28, name:"Koviladi", loc:"near Sirkazhi, TN", region:"chola", glyph:"விஷ்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"An ancient shrine in the Chola heartland celebrating the cosmic giant Trivikrama." },
+  { num:29, name:"Thiruvaheendrapuram", loc:"near Cuddalore, TN", region:"chola", glyph:"நம:", deity:"Devanatha Perumal · Hemambuja Valli", alvar:"Thirumangai Alvar", desc:"A serene temple amid groves and gardens, known for its beautiful tank and ancient architecture." },
+  { num:30, name:"Chidambaram Thiru Chitrambalam", loc:"Chidambaram, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Govindaraja Perumal · Pundarikavalli", alvar:"Multiple Alvars", desc:"Located within the Nataraja temple complex in Chidambaram, Govindaraja Perumal is enshrined here in a unique setting." },
+  { num:31, name:"Thiru Arimeya Vinnagaram", loc:"Sirkazhi, TN", region:"chola", glyph:"ஓம்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"One of the five Vinnagaram (heaven-on-earth) Divya Desams, a grand temple in Sirkazhi." },
+  { num:32, name:"Thiruvali-Thirunagari", loc:"near Sirkazhi, TN", region:"chola", glyph:"விஷ்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"Twin temples sharing festivals and rituals in the Cauvery delta region." },
+  { num:33, name:"Kapistalam", loc:"near Papanasam, TN", region:"chola", glyph:"நம:", deity:"Gajendra Varada · Hemambuja Valli", alvar:"Thirumangai Alvar", desc:"Associated with the liberation of Gajendra the elephant, who was saved by Vishnu from a crocodile." },
+  { num:34, name:"Thirukannapuram", loc:"near Nagapattinam, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Sowriraja Perumal · Abhaya Valli", alvar:"Multiple Alvars", desc:"A celebrated Chola-era temple near the coast of Tamil Nadu, known for intricate bronzes." },
+  { num:35, name:"Thiru Tanjam", loc:"Thanjavur, TN", region:"chola", glyph:"ஓம்", deity:"Neelamegha Perumal · Neelaveni", alvar:"Thirumangai Alvar", desc:"In the heart of the Chola capital Thanjavur, this Desam celebrates the dark-hued Vishnu." },
+  { num:36, name:"Thirunagari", loc:"near Sirkazhi, TN", region:"chola", glyph:"விஷ்", deity:"Nambinarayanan · Komalavalli", alvar:"Thirumangai Alvar", desc:"An important Chola Nadu Desam near Sirkazhi known for its grand gopuram." },
+  { num:37, name:"Thiruchitrakoodam", loc:"Kumbakonam, TN", region:"chola", glyph:"நம:", deity:"Aravamudhan · Komalavalli", alvar:"Multiple Alvars", desc:"Home to Lord Aravamudhan (the sweet nectar), widely celebrated in the Nalayira Divya Prabandham." },
+  { num:38, name:"Thirunandipura Vinnagaram", loc:"near Sirkazhi, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Jagannatha Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"One of the five Vinnagaram Divya Desams in the Chola region." },
+  { num:39, name:"Thiruvaimeyal", loc:"near Kumbakonam, TN", region:"chola", glyph:"ஓம்", deity:"Yoga Narasimha · Komalavalli", alvar:"Thirumangai Alvar", desc:"Known for the serene meditative Narasimha form of Vishnu." },
+  { num:40, name:"Thiruindalur", loc:"near Papanasam, TN", region:"chola", glyph:"விஷ்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Chola region Divya Desam celebrated for its architectural beauty." },
+  { num:41, name:"Thiruvarangan Puram", loc:"near Sirkazhi, TN", region:"chola", glyph:"நம:", deity:"Sowriraja Perumal", alvar:"Thirumangai Alvar", desc:"A quiet Desam in the fertile Cauvery delta." },
+  { num:42, name:"Thiru Mangai", loc:"Thirukkurallapan, TN", region:"pandya", glyph:"ஸ்ரீ", deity:"Kurallapan · Komalavalli", alvar:"Thirumangai Alvar", desc:"Named after the Alvar poet Thirumangai, this Desam has special significance." },
+  { num:43, name:"Thirukkolur", loc:"near Tirunelveli, TN", region:"pandya", glyph:"ஓம்", deity:"Vaikunda Nathan · Komalavalli", alvar:"Nammalvar", desc:"Located in southern Tamil Nadu, this is the birthplace of Nammalvar's disciple Mathurakavi." },
+  { num:44, name:"Thiruvaikunta Vinnagaram", loc:"Srivaikuntam, TN", region:"pandya", glyph:"விஷ்", deity:"Kalyana Venkatesha · Komalavalli", alvar:"Thirumangai Alvar", desc:"One of the most celebrated Pandya Desams, associated with the Vaikunta (heaven) form of Vishnu." },
+  { num:45, name:"Thiruvaragunamangai", loc:"near Kovilpatti, TN", region:"pandya", glyph:"நம:", deity:"Nindra Nambi · Komalavalli", alvar:"Thirumangai Alvar", desc:"A standing form of Vishnu is enshrined here in the Pandya Nadu region." },
+  { num:46, name:"Thiruppulingudi", loc:"near Tirunelveli, TN", region:"pandya", glyph:"ஸ்ரீ", deity:"Ninra Nambi · Komalavalli", alvar:"Multiple Alvars", desc:"An ancient Pandya Desam celebrated by Nammalvar for its peaceful beauty." },
+  { num:47, name:"Thirukurungudi", loc:"near Nanguneri, TN", region:"pandya", glyph:"ஓம்", deity:"Vaikuntha Nambi · Komalavalli", alvar:"Multiple Alvars", desc:"An important Desam near the southern tip of Tamil Nadu known for its unique customs." },
+  { num:48, name:"Thirukkurunthankudi", loc:"near Tirunelveli, TN", region:"pandya", glyph:"விஷ்", deity:"Nindra Nambi · Komalavalli", alvar:"Thirumangai Alvar", desc:"A scenic temple amid groves in the Tirunelveli region." },
+  { num:49, name:"Thiruvanvandur", loc:"near Tiruchendur, TN", region:"pandya", glyph:"நம:", deity:"Pambanai Appan · Komalavalli", alvar:"Multiple Alvars", desc:"Located near the seacoast of southern Tamil Nadu." },
+  { num:50, name:"Thiru Tengur", loc:"near Sirkazhi, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Chola Nadu Desam known for its ancient sculptures." },
+  { num:51, name:"Thiruvella Valli", loc:"near Tirunelveli, TN", region:"pandya", glyph:"ஓம்", deity:"Nindra Nambi · Komalavalli", alvar:"Thirumangai Alvar", desc:"A beautiful Pandya Desam in the agricultural heartland of southern TN." },
+  { num:52, name:"Thirukkannankudi", loc:"near Nagapattinam, TN", region:"chola", glyph:"விஷ்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"Ancient Chola temple near the Cauvery delta." },
+  { num:53, name:"Thiruppertiyur", loc:"near Chennai, TN", region:"tondai", glyph:"நம:", deity:"Azhagiya Singa Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Tondai Nadu Desam featuring Narasimha near Chennai." },
+  { num:54, name:"Thiruvidaventhai", loc:"near Chennai, TN", region:"tondai", glyph:"ஸ்ரீ", deity:"Nithyakalyana Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"An auspicious form of Vishnu enshrined near the shores of the Bay of Bengal." },
+  { num:55, name:"Thirukadigai", loc:"near Sholinghur, TN", region:"tondai", glyph:"ஓம்", deity:"Yoga Narasimha · Komalavalli", alvar:"Thirumangai Alvar", desc:"Perched atop Sholinghur hill, this is one of the most dramatic Divya Desam settings." },
+  { num:56, name:"Thirumaliruncholai", loc:"Madurai, TN", region:"pandya", glyph:"விஷ்", deity:"Kallazhagar · Sundaravalli", alvar:"Multiple Alvars", desc:"Set on the beautiful Alagar Hills near Madurai, this Desam is famous for its forests and streams." },
+  { num:57, name:"Thirunaraiyur", loc:"near Kumbakonam, TN", region:"chola", glyph:"நம:", deity:"Nambi · Komalavalli", alvar:"Multiple Alvars", desc:"Celebrated by Nammalvar as the abode of the beloved Lord." },
+  { num:58, name:"Thiruthevanartthogai", loc:"near Papanasam, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Desam celebrated for the water tank blessed by the gods." },
+  { num:59, name:"Thiru Arippan", loc:"near Nagapattinam, TN", region:"chola", glyph:"ஓம்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Chola Desam on the banks of the Cauvery." },
+  { num:60, name:"Thiruvilanadu", loc:"near Nagapattinam, TN", region:"chola", glyph:"விஷ்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"One of the many magnificent Chola-era temples on the Cauvery delta." },
+  { num:61, name:"Thiru Chentangudi", loc:"near Sirkazhi, TN", region:"chola", glyph:"நம:", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"An ancient Chola temple with beautiful bronzes." },
+  { num:62, name:"Thiruparkadal", loc:"Milky Ocean (Ksheerabdhi)", region:"vaikuntam", glyph:"ஸ்ரீ", deity:"Ranganatha · Sri Devi", alvar:"Multiple Alvars", desc:"The cosmic ocean of milk where Lord Vishnu reclines on Adisesha. This is one of three Desams located in the divine realm." },
+  { num:63, name:"Thiruvayodhya", loc:"Ayodhya, Uttar Pradesh", region:"north", glyph:"ஓம்", deity:"Rama · Sita", alvar:"Multiple Alvars", desc:"The birthplace of Lord Rama, one of the most sacred sites in North India and a Divya Desam." },
+  { num:64, name:"Thiruvadinatha", loc:"Mathura, UP", region:"north", glyph:"விஷ்", deity:"Krishna · Rukmini", alvar:"Thirumangai Alvar", desc:"The birthplace of Lord Krishna in Mathura, celebrated in the Nalayira Divya Prabandham." },
+  { num:65, name:"Thirukkudanthai", loc:"Mathura, UP", region:"north", glyph:"நம:", deity:"Dwarkadheesh · Rukmini", alvar:"Thirumangai Alvar", desc:"The ancient city of Mathura enshrines many memories of Krishna's childhood." },
+  { num:66, name:"Thiruvaikunta", loc:"Sri Vaikuntam (divine realm)", region:"vaikuntam", glyph:"ஸ்ரீ", deity:"Vaikunta Nathan · Sri Devi", alvar:"Multiple Alvars", desc:"The supreme abode of Lord Vishnu, beyond all the physical worlds. The ultimate goal of all Vaishnava devotion." },
+  { num:67, name:"Thiruparkadal Vinnagaram", loc:"Cosmic Ocean", region:"vaikuntam", glyph:"ஓம்", deity:"Vishnu · Lakshmi", alvar:"Multiple Alvars", desc:"The third heavenly Desam in the cosmic Milky Ocean." },
+  { num:68, name:"Thiruvaheendrapuram", loc:"near Cuddalore, TN", region:"chola", glyph:"விஷ்", deity:"Devanatha · Hemambuja Valli", alvar:"Thirumangai Alvar", desc:"A serene Desam near the coast of the Bay of Bengal." },
+  { num:69, name:"Thirukkavalampadi", loc:"near Sirkazhi, TN", region:"chola", glyph:"நம:", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A quiet Chola Nadu Desam in the Cauvery belt." },
+  { num:70, name:"Thiruvanvandur", loc:"near Tirunelveli, TN", region:"pandya", glyph:"ஸ்ரீ", deity:"Pambanai Appan", alvar:"Multiple Alvars", desc:"A Pandya Desam near the southern coast of Tamil Nadu." },
+  { num:71, name:"Thirukollapur", loc:"near Tirunelveli, TN", region:"pandya", glyph:"ஓம்", deity:"Kolapur Nambhi", alvar:"Multiple Alvars", desc:"A beautiful temple in the southernmost region of Pandya Nadu." },
+  { num:72, name:"Thirukkadithanam", loc:"Kerala", region:"malai", glyph:"விஷ்", deity:"Saranathan · Komalavalli", alvar:"Thirumangai Alvar", desc:"The first of the thirteen Malai Nadu (Kerala) Divya Desams, known for its serene beauty." },
+  { num:73, name:"Thiruvananthapuram", loc:"Trivandrum, Kerala", region:"malai", glyph:"நம:", deity:"Padmanabha · Sri Devi", alvar:"Multiple Alvars", desc:"The majestic Padmanabhaswamy temple in Kerala's capital, one of the wealthiest temples in the world." },
+  { num:74, name:"Thiruppuliyur", loc:"Kerala", region:"malai", glyph:"ஸ்ரீ", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Malai Nadu Desam near the ancient spice trade routes of Kerala." },
+  { num:75, name:"Thiruvituvakodu", loc:"Kerala", region:"malai", glyph:"ஓம்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A serene Desam in the forests of Kerala." },
+  { num:76, name:"Thiru Thiruppullani", loc:"near Ramanathapuram, TN", region:"pandya", glyph:"விஷ்", deity:"Aadikesava Perumal · Komalavalli", alvar:"Multiple Alvars", desc:"The site where Rama worshipped Vishnu before building the bridge to Lanka, associated with the Ramayana." },
+  { num:77, name:"Thirukkurungudi", loc:"Nanguneri, TN", region:"pandya", glyph:"நம:", deity:"Vaikuntha Nambi", alvar:"Multiple Alvars", desc:"A celebrated Pandya Desam near Nanguneri." },
+  { num:78, name:"Thiruppernagar", loc:"near Kumbakonam, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Appan · Komalavalli", alvar:"Multiple Alvars", desc:"A Chola Desam known for the gentle fatherly form of Vishnu." },
+  { num:79, name:"Thiruvallur", loc:"Tiruvallur, TN", region:"tondai", glyph:"ஓம்", deity:"Veeraraghava Perumal · Kanakavalli", alvar:"Multiple Alvars", desc:"A major Tondai Desam near Chennai celebrated by multiple Alvars." },
+  { num:80, name:"Thiruputtkuzhi", loc:"near Kanchipuram, TN", region:"tondai", glyph:"விஷ்", deity:"Vijayasana Perumal · Maragathavalli", alvar:"Thirumangai Alvar", desc:"Associated with Arjuna's penance and the Pandava connection to Kanchipuram." },
+  { num:81, name:"Thiruventipuram", loc:"near Cuddalore, TN", region:"tondai", glyph:"நம:", deity:"Trivikrama · Hemambuja Valli", alvar:"Thirumangai Alvar", desc:"A coastal Tondai Desam on the Coromandel Coast." },
+  { num:82, name:"Thirusirupuliyur", loc:"near Cuddalore, TN", region:"tondai", glyph:"ஸ்ரீ", deity:"Arulala Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"An ancient Desam in the transition zone between Tondai and Chola Nadu." },
+  { num:83, name:"Thirukoilur", loc:"near Villupuram, TN", region:"tondai", glyph:"ஓம்", deity:"Trivikrama · Komalavalli", alvar:"Multiple Alvars", desc:"A historically significant temple near Villupuram celebrated by multiple Alvars." },
+  { num:84, name:"Thirukazhicheerama Vinnagaram", loc:"near Sirkazhi, TN", region:"chola", glyph:"விஷ்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"One of the five Vinnagaram Desams in Tamil Nadu." },
+  { num:85, name:"Thiru Aanilai", loc:"near Nagapattinam, TN", region:"chola", glyph:"நம:", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A small but ancient Chola Desam near the coast." },
+  { num:86, name:"Thiruchirai", loc:"near Kumbakonam, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Saranathan · Komalavalli", alvar:"Thirumangai Alvar", desc:"A tranquil Chola Desam on the banks of a sacred tank." },
+  { num:87, name:"Thiruppullabhoothangudi", loc:"near Thanjavur, TN", region:"chola", glyph:"ஓம்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Chola Desam known for the lush forests that once surrounded it." },
+  { num:88, name:"Thiruarimeya Vinnagaram", loc:"Sirkazhi, TN", region:"chola", glyph:"விஷ்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"One of the sky-reaching Vinnagaram temples in Sirkazhi." },
+  { num:89, name:"Thirudevanartthogai", loc:"near Papanasam, TN", region:"chola", glyph:"நம:", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"An ancient Desam near the river banks of the Cauvery." },
+  { num:90, name:"Thiru Thanjam", loc:"Thanjavur, TN", region:"chola", glyph:"ஸ்ரீ", deity:"Neelamegha Perumal", alvar:"Thirumangai Alvar", desc:"A Chola-era Desam in the great Chola capital Thanjavur." },
+  { num:91, name:"Thirunaangur", loc:"near Sirkazhi, TN", region:"chola", glyph:"ஓம்", deity:"Multiple deities", alvar:"Thirumangai Alvar", desc:"A cluster of 11 temples in Thirunaangur celebrated together in the Divya Prabandham." },
+  { num:92, name:"Thirumoozhikalam", loc:"Moolakkal, Kerala", region:"malai", glyph:"விஷ்", deity:"Lakshmana Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Malai Nadu Desam associated with Lakshmana's worship of Vishnu." },
+  { num:93, name:"Thiruvaran Vilai", loc:"Kerala", region:"malai", glyph:"நம:", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Kerala Desam in the lush Western Ghats foothills." },
+  { num:94, name:"Thiruvanparisaram", loc:"Kerala", region:"malai", glyph:"ஸ்ரீ", deity:"Lakshmana Perumal", alvar:"Thirumangai Alvar", desc:"A serene Malai Nadu Desam associated with Lakshmana's devotion." },
+  { num:95, name:"Thiruvataaru", loc:"Thiruvalla, Kerala", region:"malai", glyph:"ஓம்", deity:"Pancha Pandava Perumal", alvar:"Thirumangai Alvar", desc:"A Malai Nadu Desam associated with the five Pandava brothers." },
+  { num:96, name:"Thirukatkarai", loc:"Kerala", region:"malai", glyph:"விஷ்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Desam nestled in the lush greenery of Kerala." },
+  { num:97, name:"Thiruvattaru", loc:"near Kanyakumari, TN", region:"malai", glyph:"நம:", deity:"Adi Kesava Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"A beautiful Desam at the southernmost tip of India near Kanyakumari." },
+  { num:98, name:"Thirukkodithanam", loc:"Changanacherry, Kerala", region:"malai", glyph:"ஸ்ரீ", deity:"Mahavishnu · Komalavalli", alvar:"Thirumangai Alvar", desc:"A major Kerala Desam in Changanacherry associated with great antiquity." },
+  { num:99, name:"Thiruvaarpu", loc:"near Kottayam, Kerala", region:"malai", glyph:"ஓம்", deity:"Pandya Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"A serene Malai Nadu Desam on the backwaters of Kerala." },
+  { num:100, name:"Thiruppuliyur", loc:"near Kozhikode, Kerala", region:"malai", glyph:"விஷ்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A Desam in northern Kerala known for its ancient sanctity." },
+  { num:101, name:"Badrinath", loc:"Chamoli, Uttarakhand", region:"north", glyph:"நம:", deity:"Badrinatha · Sri Devi", alvar:"Thirumangai Alvar", desc:"The sacred Himalayan shrine where Lord Vishnu meditates in the form of Badrinatha. One of the four Char Dham pilgrimage sites." },
+  { num:102, name:"Saligramam", loc:"Muktinath, Nepal", region:"north", glyph:"ஸ்ரீ", deity:"Murthi Perumal · Komalavalli", alvar:"Thirumangai Alvar", desc:"Near the Gandaki river in Nepal where sacred Shaligrama stones are found, representing Vishnu." },
+  { num:103, name:"Thiru Naimisaranyam", loc:"Sitapur, UP", region:"north", glyph:"ஓம்", deity:"Hrushikesha · Lakshmana Valli", alvar:"Thirumangai Alvar", desc:"The sacred forest of Naimisharanya where the great Puranas were first narrated." },
+  { num:104, name:"Thiruvinnagaravinnagaram", loc:"North India", region:"north", glyph:"விஷ்", deity:"Trivikrama · Komalavalli", alvar:"Thirumangai Alvar", desc:"A north Indian Desam celebrated in the Divya Prabandham." },
+  { num:105, name:"Thirumoozhikalam", loc:"Lalithagiri, Odisha", region:"north", glyph:"நம:", deity:"Gopala · Komalavalli", alvar:"Thirumangai Alvar", desc:"The Jagannath Puri in Odisha where Lord Vishnu is worshipped as Jagannatha." },
+  { num:106, name:"Dwarka", loc:"Dwarka, Gujarat", region:"north", glyph:"ஸ்ரீ", deity:"Dwarkadheesh · Rukmini", alvar:"Multiple Alvars", desc:"The ancient city built by Krishna on the western coast of India, now submerged in the sea." },
+  { num:107, name:"Thiruvenkatam", loc:"Tirupati, AP", region:"north", glyph:"ஓம்", deity:"Venkateswara · Alamelu", alvar:"Multiple Alvars", desc:"The richest temple in the world atop the Tirumala Hills, where Lord Venkateswara blesses millions of pilgrims each year." },
+  { num:108, name:"Srimushnam", loc:"near Chidambaram, TN", region:"chola", glyph:"விஷ்", deity:"Bhuvaragha Perumal · Komalavalli", alvar:"Multiple Alvars", desc:"The 108th and last of the Divya Desams, associated with the Varaha (boar) incarnation of Vishnu." }
+];
+
+let activeFilter = 'all';
+let visitedSet = new Set(JSON.parse(localStorage.getItem('visited') || '[]'));
+
+function renderTemples(filter) {
+  const grid = document.getElementById('temple-grid');
+  const countEl = document.getElementById('temple-count');
+  const filtered = filter === 'all' ? temples : temples.filter(t => t.region === filter);
+  countEl.textContent = filtered.length + ' temples';
+  grid.innerHTML = filtered.map((t,i) => `
+    <div class="temple-card" onclick="openModal(${t.num-1})" style="animation:fadeUp 0.4s ${i*0.03}s both ease">
+      <div class="temple-card-top">
+        <div class="temple-glyph">${t.glyph}</div>
+        <div class="temple-num">${String(t.num).padStart(2,'0')}</div>
+      </div>
+      <div class="temple-card-body">
+        <div class="temple-name">${t.name}</div>
+        <div class="temple-loc">${t.loc}</div>
+        <div class="temple-alvar">${t.alvar.split('·')[0].trim()}</div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function filterTemples(region, el) {
+  activeFilter = region;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  if (el) el.classList.add('active');
+  renderTemples(region);
+  document.getElementById('temples').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function openModal(idx) {
+  const t = temples[idx];
+  document.getElementById('modal-num').textContent = `Divya Desam · ${String(t.num).padStart(2,'0')} of 108`;
+  document.getElementById('modal-name').textContent = t.name;
+  document.getElementById('modal-loc').textContent = t.loc;
+  document.getElementById('modal-body').textContent = t.desc;
+  document.getElementById('modal-deity').textContent = t.deity;
+  document.getElementById('modal-alvar').textContent = t.alvar;
+  document.getElementById('modal-overlay').classList.add('open');
+}
+
+function closeModal() {
+  document.getElementById('modal-overlay').classList.remove('open');
+}
+
+function closeModalOnOverlay(e) {
+  if (e.target === document.getElementById('modal-overlay')) closeModal();
+}
+
+function updateTracker() {
+  const pct = Math.round((visitedSet.size / 108) * 100);
+  document.getElementById('tracker-fill').style.width = pct + '%';
+  document.getElementById('tracker-pct').textContent = pct + '%';
+  document.getElementById('visited-count').textContent = visitedSet.size;
+}
+
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+renderTemples('all');
+updateTracker();
+</script>
+</body>
+</html>
